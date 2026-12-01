@@ -1,0 +1,22 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# macOS metadata
+.DS_Store
+
+# Generated customer-level CSV (summary & figures are tracked)
+outputs/clustered_customers.csv
